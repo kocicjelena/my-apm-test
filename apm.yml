@@ -1,0 +1,12 @@
+name: my-apm-test
+version: 1.0.0
+description: APM project for my-apm-test
+author: Jelena
+dependencies:
+  apm:
+  - microsoft/apm-sample-package#v1.0.0
+  - github/awesome-copilot/skills/review-and-refactor
+  - github/github-mcp-server
+  mcp: []
+includes: auto
+scripts: {}
